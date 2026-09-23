@@ -32,7 +32,6 @@ Learning   →  OWASP Top 10 · PortSwigger Web Academy · HackTheBox
 
 | repo | description |
 |------|-------------|
-| [telegramgptonpython](https://github.com/Xeone52670v3/telegramgptonpython) | Telegram bot integrated with OpenAI API |
 | [pywiki](https://github.com/Xeone52670v3/pywiki) | Wikipedia desktop app — Python + Qt GUI |
 | [java-oop-labs](https://github.com/Xeone52670v3/college_suitt_work_tka) | Java OOP — custom LinkedList, Generics, Exceptions |
 
