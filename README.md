@@ -10,8 +10,8 @@
 
 ```bash
 $ whoami
-> Vadym Tkachuk — Cybersecurity student @ ДУІТЗ, Odesa 🇺🇦
-> 3rd year | AppSec oriented | Breaking things to fix them
+> Vadym Tkachuk — Cybersecurity student @ ДУІТЗ, Odesa 
+> 4th year | AppSec oriented | Breaking things to fix them
 ```
 
 ---
