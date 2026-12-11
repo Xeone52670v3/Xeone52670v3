@@ -11,7 +11,7 @@
 ```bash
 $ whoami
 > Vadym Tkachuk — Cybersecurity student @ ДУІТЗ, Odesa 
-> 4th year | AppSec oriented | Breaking things to fix them
+> 4th year | Breaking things to fix them
 ```
 
 ---
